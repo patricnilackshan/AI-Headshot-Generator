@@ -37,7 +37,7 @@ This repository provides a ready-to-run Google Colab notebook that installs and 
 
 ### Run
 1. Open the notebook in Colab:
-   [Professional_Headshot_Photo_Generator.ipynb](https://colab.research.google.com/github/patricnilackshan/ai-headshot-generator/blob/main/Professional_Headshot_Photo_Generator.ipynb)
+   [Professional_Headshot_Photo_Generator.ipynb](https://colab.research.google.com/github/patricnilackshan/AI-Headshot-Generator/blob/main/Professional_Headshot_Photo_Generator.ipynb)
 2. Run the setup cell. It installs dependencies, clones Fooocus, and launches it with `--share`.
 3. Open the Gradio link printed in the output console to access the WebUI.
 4. Enter a prompt and generate your headshot.
@@ -47,7 +47,7 @@ This repository provides a ready-to-run Google Colab notebook that installs and 
 ## Project Structure
 
 ```
-ai-headshot-generator/
+AI-Headshot-Generator/
 ├── Professional_Headshot_Photo_Generator.ipynb  # Colab notebook that launches Fooocus
 ├── LICENSE
 └── README.md
